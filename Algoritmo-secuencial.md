@@ -1,1 +1,1 @@
-![algoritmos.jpeg](https://github.com/FYAAndresTangatife/Media-tecnica/assets/101893948/6b5b8270-e2b2-4f05-82ac-bb3102a09294
+![](https://steamcommunity.com/sharedfiles/filedetails/?id=716693768&searchtext=colombia)
