@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fconcepto.de%2Falgoritmo-en-informatica%2F&psig=AOvVaw1uYoEnSPsJPze6nivp8j2p&ust=1712412859176000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIC0m5ihq4UDFQAAAAAdAAAAABAE)
+![algoritmos.jpeg](https://github.com/FYAAndresTangatife/Media-tecnica/assets/101893948/6b5b8270-e2b2-4f05-82ac-bb3102a09294
